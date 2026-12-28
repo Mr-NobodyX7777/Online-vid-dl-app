@@ -1,0 +1,24 @@
+# Flutter / Dart build output
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Local machine settings (paths to your SDKs; never commit)
+android/local.properties
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# Android signing keys (never commit)
+android/key.properties
+*.jks
+*.keystore
+
+# iOS dependency folder (rebuilt by pod install)
+ios/Pods/
