@@ -1,7 +1,7 @@
-# YouTube DL Mobile (app)
+#OVDA - (Online Video Download App)
 
-Flutter client for the download server in the `youtube-dl-server` repository.
-
+Flutter client for the download server in the `Online-vid-dl-app` repository.
+It can download only the audio of the video as well :)
 ## Setup
 
 1. Install Flutter 3.33 or newer.
