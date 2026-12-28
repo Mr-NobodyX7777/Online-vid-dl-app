@@ -275,4 +275,4 @@ Use this app only for content you own, have permission to save, or are otherwise
 
 ## License
 
-GNU General Public License v3.0. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE).
