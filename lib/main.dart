@@ -24,7 +24,7 @@ class YouTubeDlApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) => MaterialApp(
         debugShowCheckedModeBanner: false,
-        title: 'YouTube DL Mobile',
+        title: 'OVDA',
         theme: buildTheme(),
         home: Shell(state: state),
       );
@@ -93,8 +93,7 @@ class _ShellState extends State<Shell> {
         title: const Row(children: [
           Icon(Icons.play_circle_fill_rounded, color: AppColors.accent),
           SizedBox(width: 10),
-          Text('YouTube DL', style: TextStyle(fontWeight: FontWeight.w800)),
-          Text(' Mobile', style: TextStyle(color: AppColors.muted)),
+          Text('OVDA', style: TextStyle(fontWeight: FontWeight.w800)),
         ]),
         actions: [
           ListenableBuilder(
