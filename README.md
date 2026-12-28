@@ -19,10 +19,10 @@ It can download only the audio of the video as well :)
    ```
 
 ## Connecting to the server
+The server set up is in this repository -->https://github.com/Mr-NobodyX7777/Online-vid-dl-server
 
 Start the server on your computer, then open **Settings** in the app and enter the server address and API key. The key is stored in the device's secure storage and is never written into the code.
 
 ## Notes
 
-- Do not commit `android/local.properties`, signing keys, or any file containing an API key. The `.gitignore` covers these.
 - The app needs the server running and the phone on the same Wi-Fi network.
